@@ -1,4 +1,4 @@
-This wiki clarifies the purpose of each function of Four Mountains beta 324. The source code is divided into several sections. Unused functions are marked with an asterisk (*). Trivial functions are marked with two asterisks.
+This wiki clarifies the purpose of each function or global variable of Four Mountains beta 324. The source code is divided into several sections. Unused functions are marked with an asterisk (*). Trivial functions are marked with two asterisks.
 
 ## Engine
 
