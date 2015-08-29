@@ -1,4 +1,4 @@
-This wiki clarifies the purpose of each function of Four Mountains beta 324. The source code is divided into several sections.
+This wiki clarifies the purpose of each function of Four Mountains beta 324. The source code is divided into several sections. Unused functions are marked with an asterisk (*). Trivial functions are marked with two asterisks.
 
 ## Engine
 
@@ -40,11 +40,72 @@ This wiki clarifies the purpose of each function of Four Mountains beta 324. The
 [[changeTurn]]
 [[availableSlot]]
 [[availableSlots]]
-[[getNames]] UNUSED
-[[getAbsVals]] UNUSED
-[[getNecStaVals]] UNUSED
+[[getNames]]*
+[[getAbsVals]]*
+[[getNecStaVals]]*
 [[attemptMove]]
 
 ## UI
 
+[[window.addEventListener]]**
+[[checkKeyPressed]]**
+[[makeSlotGrid]]
+[[startButtonLabel]]
+[[updateButton]]
+[[setDefaultInfoBox]]
+[[defaultHover]]
+[[reportTurn]]
+[[Slot]]
+[[slotClick]]
+[[createGrid]]
+[[Level]]
+[[Cluster]]
+[[describeDecency]]
+[[getClusterName]]
+[[getLevelName]]
+[[getPotentialSlot]]
+[[getSlotSymbol]]
+[[describeQuality]]
+[[describeSlot]]
+[[createMetaphysics]]
+[[personsInSlot]]
+[[drawPersons]]
+[[hexToRgb]]
+[[rgbToHex]]
+[[slotHover]]
+[[drawInfoBox]]
+[[bensHover]]
+[[groupBensHover]]
+[[startGameHover]]**
+[[newPersonHover]]**
+[[delPersonHover]]**
+[[autoPlayHover]]**
+[[restartHover]]**
+[[BasicModeHover]]**
+[[compStratModeHover]]**
+[[SpatialModeHover]]**
+[[initBasicModeDisplay]]
+[[initSpatialModeDisplay]]
+[[remLast4]]
+[[drawModeSelector]]
+[[drawGrid]]
+[[drawIds]]
+[[calcPersonMor]]
+[[calcGroupMor]]
+[[calcDecency]]
+[[dispValDecency]]
+[[reportValDiff]]
+[[updatePersonList]]
+[[nullVals]]
+[[calcStrategyRows]]
+[[makePersonStratArr]]
+[[drawStrategyList]]
+[[drawPersonList]]
+[[updateGroupList]]
+[[drawGroupList]]
+[[getBenLimit]]
+[[findColorsByXY]]
+[[colorBenTableCell]]
+[[drawButton]]
 
+## 
