@@ -108,4 +108,37 @@ This wiki clarifies the purpose of each function of Four Mountains beta 324. The
 [[colorBenTableCell]]
 [[drawButton]]
 
-## 
+## AI
+
+[[nullValForEachPerson]]
+[[getStrategyNameById]]
+[[getStrategyRuleById]]
+[[Strategy]]
+[[ai]]
+[[createStrategies]]
+
+## Groups
+
+[[powerSetOf]]
+[[Group]]
+[[GroupRole]]
+[[contains]]
+[[sumValArr]]
+[[calcGroupBens]]
+[[calcGroups]]
+[[sumBens]]
+[[personListToIds]]
+[[copyGroups]]
+[[groupsMembersToIdLists]]
+[[prsonListsToGroupIdLists]]
+[[copyPersonById]]
+[[makeGroupFromIds]]
+[[makeGroupsFromIdLists]]
+[[addGroupBens]]
+[[calcBensByIds]]
+[[calcAllGroupBens]]
+[[personIsMemberOfGroup]]
+[[calcAllGroupVals]]
+[[addGroups]]
+
+## [[init]]
